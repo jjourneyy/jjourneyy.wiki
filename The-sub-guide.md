@@ -1,0 +1,3 @@
+For more details on Heart-to-Hearts, have [RS Gold ](http://www.rsgoldmall.com/ ) a look at the sub-guide which contains the locations, specifications, and other details for each Heart-to-Heart in Xenoblade.Xenoblade functions 480 side-quests. If finishing that many side-quests is challenging to you, you should know it's nothing in comparison to [FIFA Ultimate Team Coins](http://www.fifa16coinsmall.com ) acquiring them. 
+
+Quests are provided only if certain circumstances are met. The NPC providing the pursuit must be existing, which is identified by a lot of duration of day. In some situations they have appreciation specifications as well, either between themselves and another NPC, or even between yourself and the particular city.
