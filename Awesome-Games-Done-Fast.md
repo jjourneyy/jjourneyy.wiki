@@ -1,0 +1,3 @@
+SGDQ 2015 has raised more during this occasion than any SGDQ before it. Furthermore, 2015 is the first season that both Awesome Games Done Fast and Summer months Games Done Quick have received over $1,000,000 each, bringing in over $2.8 thousand for [FIFA Ultimate Team Coins ](http://www.fifa16coinsmall.com ) different charitable groups.
+
+This extended occasion presented 160 different speedruns of some of the most unforgettable activities created such as Donkey Kong Nation, Extremely Mario World 2: Yoshi's Island, Extremely Mario 64, and Banjo-Tooie, as well as some really unusual activities with really unusual science such as Sound Boom: Rise of Lyric and Octodad: Dadliest Catch.
