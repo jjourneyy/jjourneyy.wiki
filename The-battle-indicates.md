@@ -1,0 +1,3 @@
+Later in the experience, getting automatic strikes is needed to renew certain capabilities known as Skills Artistry. You must be within a affordable variety for your tool in order to battle efficiently. The natural hurdle around the battle will only raise [FIFA Ultimate Team Coins ](http://www.fifa16coinsmall.com ) after the battle indicates. 
+
+Once you’ve beaten a sequence of M63 and M69 Mechons, a large M82 will fall at the front side of your team. Go through same techniques to carry him down.  You obtain management of him during battle and get back-up from Reyn, his excellent buddy and your first team partner.
