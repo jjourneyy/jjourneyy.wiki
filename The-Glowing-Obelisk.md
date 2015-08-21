@@ -1,0 +1,3 @@
+Have a look at your map and you'll see that the Glowing Obelisk is likely nearest milestone, based on how much discovery you've done. Warp to the Obelisk and come south east toward the Igna territory; a space protected by lizard-men.As you go up the hill (assuming you're arriving from the east), you'll get ambushed by four Igna security [FIFA Ultimate Team Coins ](http://www.fifa16coinsmall.com ) officers. 
+
+After working with them, the offering is awaiting you to the remaining. Rather than run headlong for the Providing, strategy from the the southern part of so you can get it without having to battle the highly effective Igna gaurd. Hold out for his returning to make and you can put your way to the Providing.
