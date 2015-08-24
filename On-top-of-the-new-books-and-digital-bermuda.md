@@ -1,0 +1,4 @@
+On top of the new books and digital bermuda, a Fable: The Trip Prima technique guide and a Dream world holy bible are in the works. The world holy bible will consist of material from all formerly released Dream activities.For more on the two future activities in the sequence, analyze out GameSpot's newest protection of Fable: The Trip and [FIFA Ultimate Team Coins ](http://www.fifa16coinsmall.com ) Fable: Characters.  
+
+More than two decades ago, gamers who bought the System 360 edition of Splinter Mobile Indictment were guaranteed admission to the try out period of Ghost Recon: Upcoming Knight. Ubisoft is finally prepared to make excellent on that guarantee, as the founder nowadays declared that the Upcoming Knight try out will run from Apr 19 through May 2 for the System 360 and PlayStation 3.
+After several setbacks, this Upcoming Knight is almost prepared for the present.
