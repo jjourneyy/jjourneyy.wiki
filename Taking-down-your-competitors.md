@@ -1,0 +1,3 @@
+Taking down your competitors this time isn't about finishing a set of tasks, it's about decline and battling places, known as regions, to challenge the energy of those managing them. "What we do do is allow you to deal with the regions not just in any purchase, but to finish objectives within the regions to processor away at them, in [FIFA Ultimate Team Coins ](http://www.fifa16coinsmall.com ) any purchase," explains Andrew. "
+
+So if you want to go in and take a region from main to division, and do everything in the begin globe, 100% and understand everything there is to understand about that region, the personality involved, you can. Or you can do bite-sized items all over the map. You can begin cracking away here and there. 
