@@ -1,0 +1,3 @@
+Avi and Ari Arad have proved helpful on X-Men, Metal Man, and even the Spider Man movies, so they're no unknown individuals to action movies. Take-Two's CEO says that a film is the company's attempt to bring Borderlands to an even wider [FIFA Ultimate Team Coins ](http://www.fifa16coinsmall.com ) audiences, stating: 
+
+"Our Borderlands series is improving in popularity, and we've designed a group with the powerful factors needed to present this unique cross-platform property to a whole new worldwide audiences . . . Lionsgate has showed up as a significant innovative energy in the worldwide industry with a tremendous information of brands; our affiliates at Equipment box have designed and gathered an popular property;
