@@ -1,0 +1,3 @@
+There's a minor opportunity that you'll have to get back a celebration participant or two, so hold onto your evaluate sections in situation someone needs revivin'.Once you've beaten the Protector, the wedding will be complete. An raise will appear at the feet of the sculpture, but it's [FIFA Ultimate Team Coins ](http://www.fifa16coinsmall.com ) non-operational. 
+
+Visit the remaining and you'll discover some grape vines. Go up them, then keep rise the statue-face using the way of the sculpture, and areas of grape vines, to achieve the top, and eventually, the Bionis' Internal.There's not a whole lot to do at this factor in the medial side. Adhere to the route to the right, and hop in water. 
