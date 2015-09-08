@@ -1,0 +1,3 @@
+Max Payne Mobile for iOS will run on the iPhone 3GS, iPhone 4, iPhone 4S, iPod Touch 4, iPad 1, iPad 2, and the new iPad. Rockstar will release a record of reinforced Android operating system gadgets at a later time frame. A cost for Max Payne Mobile was not declared.This is not initially Rockstar has brought one of its significant businesses to <a href="http://www.fifa16coinsmall.com">FIFA Ultimate Team Coins</a> cellular phones. 
+
+Last fall, the organization released Huge Robbery Auto III for iOS and Android operating system devices.The next console sequel in the franchise--Max Payne 3--is scheduled to appear for the System 360 and PlayStation 3 in North The united states on May 15, with a Western release scheduled for May 18. 
