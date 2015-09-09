@@ -1,0 +1,3 @@
+Chou Chou also has the capability to become one of her seven different individualities to enhance her fight and language abilities. While the masochistic personality is more childlike and klutzy in characteristics, the tsundere personality is more cold and gradually heats up up to individuals gradually. All seven individualities are [FIFA Ultimate Team Coins ](http://www.fifa16coinsmall.com ) apparent parodies of cartoons generalizations.
+
+Dialogue options to win minions over modify based on the individualities implemented. A dominatrix-style vicious personality would be better suitable against submissive competitors, while a vitality personality would improve in successful over overactive competitors.
